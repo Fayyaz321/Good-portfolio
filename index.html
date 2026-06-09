@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fayyaz Ur Rehman — Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">FUR</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certs">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#skills" onclick="closeMenu()">Skills</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#certs" onclick="closeMenu()">Certificates</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="glow g1"></div>
+      <div class="glow g2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="photo-ring"></div>
+        <img src="image.png" alt="Fayyaz Ur Rehman" class="hero-photo" id="heroPhoto" />
+        <div class="photo-fallback" id="photoFallback">FUR</div>
+        <div class="status-dot"></div>
+      </div>
+      <div class="hero-text">
+        <div class="tag animate-in" style="--d:0.1s">⚡ Available for Freelance</div>
+        <h1 class="animate-in" style="--d:0.2s">Fayyaz <span class="accent">Ur Rehman</span></h1>
+        <p class="role animate-in" style="--d:0.3s">Web Developer</p>
+        <p class="bio animate-in" style="--d:0.4s">Self-taught developer from <strong>Karachi, Pakistan</strong> — building clean, responsive websites with HTML, CSS, JavaScript & Python.</p>
+        <div class="hero-btns animate-in" style="--d:0.5s">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="https://wa.me/923452291320" target="_blank" class="btn btn-outline">💬 WhatsApp Me</a>
+        </div>
+        <div class="hero-badges animate-in" style="--d:0.6s">
+          <span class="badge">Fiverr</span>
+          <span class="badge">Upwork</span>
+          <span class="badge">GitHub</span>
+          <span class="badge cisco">Cisco Certified</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">What I Know</span>
+        <h2>My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="HTML5">
+          <div class="skill-icon html">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>Semantic markup & structure</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="CSS3">
+          <div class="skill-icon css">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+          </div>
+          <h3>CSS3</h3>
+          <p>Responsive & modern styling</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="JavaScript">
+          <div class="skill-icon js">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Interactive web features</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Python">
+          <div class="skill-icon py">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.79zm-4.8 3.46l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg>
+          </div>
+          <h3>Python</h3>
+          <p>Scripting & automation</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Git">
+          <div class="skill-icon git">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+          </div>
+          <h3>Git & GitHub</h3>
+          <p>Version control & deployment</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Responsive">
+          <div class="skill-icon resp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first approach</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:87%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section dark" id="projects">
+    <div class="container">
+      <div class="section-head light">
+        <span class="label">My Work</span>
+        <h2>Live <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-tag">Featured</div>
+          <div class="project-img">🏭</div>
+          <div class="project-info">
+            <h3>Shekhani Industries</h3>
+            <p>Professional company website for a Karachi-based industrial business. Full responsive design with modern layout.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <a href="https://fayyaz321.github.io/shiekhani-industries.html/" target="_blank" class="project-link">View Live →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">👨‍💻</div>
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>Personal developer portfolio with image slider and project showcase.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <a href="https://fayyaz321.github.io/Fayyaz-khaan/" target="_blank" class="project-link">View Live →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">🌐</div>
+          <div class="project-info">
+            <h3>Web Project 3</h3>
+            <p>Another live project demonstrating responsive web development skills.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <a href="https://fayyaz321.github.io/fayyaz-khaaa/" target="_blank" class="project-link">View Live →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">📁</div>
+          <div class="project-info">
+            <h3>Web Project 4</h3>
+            <p>Additional GitHub Pages project showcasing frontend development work.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <a href="https://fayyaz321.github.io/khanfayyaz/" target="_blank" class="project-link">View Live →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section" id="certs">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">Verified</span>
+        <h2>My <span class="accent">Certificates</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-logo">
+            <div class="cisco-badge">
+              <div class="cisco-top">
+                <span class="cisco-bars">||||| |||||</span>
+                <div>
+                  <div class="cisco-name">CISCO</div>
+                  <div class="cisco-sub">Networking Academy</div>
+                </div>
+              </div>
+              <div class="cert-verified">✓ Verified</div>
+              <div class="cert-waves">
+                <div class="wave w1"></div>
+                <div class="wave w2"></div>
+                <div class="wave w3"></div>
+              </div>
+              <div class="cert-title-badge">Python Essentials 1</div>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3>Python Essentials 1</h3>
+            <p>Cisco Networking Academy</p>
+            <span class="cert-level">Beginner Level</span>
+            <p class="cert-desc">Fundamentals of Python programming including variables, data types, loops, and functions.</p>
+            <div class="cert-issued">Issued: 2025</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo">
+            <div class="cisco-badge">
+              <div class="cisco-top">
+                <span class="cisco-bars">||||| |||||</span>
+                <div>
+                  <div class="cisco-name">CISCO</div>
+                  <div class="cisco-sub">Networking Academy</div>
+                </div>
+              </div>
+              <div class="cert-verified">✓ Verified</div>
+              <div class="cert-waves">
+                <div class="wave w1"></div>
+                <div class="wave w2"></div>
+                <div class="wave w3"></div>
+              </div>
+              <div class="cert-title-badge">Python Essentials 2</div>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3>Python Essentials 2</h3>
+            <p>Cisco Networking Academy</p>
+            <span class="cert-level intermediate">Intermediate Level</span>
+            <p class="cert-desc">Intermediate Python including OOP, modules, packages, exceptions, and file processing.</p>
+            <div class="cert-issued">Issued: December 07, 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREELANCE -->
+  <section class="section hire" id="hire">
+    <div class="container">
+      <div class="hire-box">
+        <div class="hire-text">
+          <span class="label">Hire Me</span>
+          <h2>Available on <span class="accent">Freelance Platforms</span></h2>
+          <p>Looking for a reliable web developer? Find me on these platforms or contact me directly.</p>
+          <div class="platform-links">
+            <a href="https://www.fiverr.com" target="_blank" class="platform-btn fiverr">
+              <span>🟢</span> Fiverr
+            </a>
+            <a href="https://www.upwork.com" target="_blank" class="platform-btn upwork">
+              <span>🔵</span> Upwork
+            </a>
+            <a href="https://github.com/Fayyaz321" target="_blank" class="platform-btn github">
+              <span>⚫</span> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="hire-stats">
+          <div class="stat">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Live Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Cisco Certs</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section dark" id="contact">
+    <div class="container">
+      <div class="section-head light">
+        <span class="label">Get in Touch</span>
+        <h2>Contact <span class="accent">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Karachi, Pakistan</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/923452291320">+92 345 2291320</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:khanfayyaz736@gmail.com">khanfayyaz736@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💻</div>
+            <div>
+              <strong>GitHub</strong>
+              <a href="https://github.com/Fayyaz321" target="_blank">github.com/Fayyaz321</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <input type="text" id="nameInput" placeholder="Your Name" />
+          <input type="email" id="emailInput" placeholder="Your Email" />
+          <textarea id="msgInput" placeholder="Your Message..." rows="5"></textarea>
+          <button class="btn btn-primary" onclick="sendMessage()">Send via WhatsApp 💬</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">FUR</div>
+        <p>Fayyaz Ur Rehman — Web Developer from Karachi, Pakistan</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Fayyaz Ur Rehman. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
